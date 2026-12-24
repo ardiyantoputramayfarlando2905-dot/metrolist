@@ -1,6 +1,6 @@
 # Metrolist Community Build
 
-Unofficial Android community build of [Metrolist](https://github.com/MetrolistGroup/Metrolist), maintained under the public alias **Zeein**.
+Unofficial Android community builds of [Metrolist](https://github.com/MetrolistGroup/Metrolist), maintained under the public alias **Zeein**.
 
 This repository contains the reproducible customization patch and GitHub Actions workflow. The upstream Metrolist source is checked out for each build, patched without removing original contributor credits, compiled, verified, and published as a **new prerelease**. Existing releases are not overwritten.
 
@@ -10,16 +10,22 @@ This repository contains the reproducible customization patch and GitHub Actions
 - Adds links to this community-build repository and the public WhatsApp announcement channel.
 - Keeps the original Metrolist creator, lead, collaborator credits, and upstream community links.
 - Builds from the current upstream main by default, so upstream performance and bug-fix work is carried forward.
+- Publishes both the **standard** and **FOSS** Android flavors.
+
+## APK variants
+
+- `Metrolist-Community.apk`: standard flavor, debug build type.
+- `Metrolist-Community-foss.apk`: FOSS flavor, debug build type. It keeps the upstream FOSS configuration, including the disabled in-app updater and excluded Sentry integration.
+
+Both are test prereleases with the same application ID (`com.metrolist.music.debug`). They are alternatives; install one at a time rather than side by side.
 
 ## Install notes
 
-The workflow builds the Android standardDebug variant. It is a debug-signed test build with the package suffix .debug, so it can be installed alongside the official Metrolist package. It is a prerelease and may be unstable.
-
-GitHub-hosted runners generate a temporary debug signing key. For later community builds, Android may require uninstalling the previous community-debug build before installing the next one. Back up app data before uninstalling.
+The APKs are debug-signed test builds and may be unstable. GitHub-hosted runners generate a temporary debug signing key, so a later nightly may not be accepted as an in-place update. Back up app data before uninstalling an older community build.
 
 ## Releases
 
-Open [Releases](https://github.com/ardiyantoputramayfarlando2905-dot/metrolist/releases). Every successful run creates a unique metrolist-community-nightly prerelease and keeps earlier releases intact.
+Open [Releases](https://github.com/ardiyantoputramayfarlando2905-dot/metrolist/releases). Every successful run creates a unique metrolist-community-nightly prerelease and keeps earlier releases intact. Each release includes both APK variants, SHA-256 checksums, and the complete patched source archive.
 
 ## Attribution and license
 
