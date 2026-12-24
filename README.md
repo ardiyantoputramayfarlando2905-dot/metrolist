@@ -1,6 +1,6 @@
 # Metrolist Community Build
 
-Unofficial Android community build of [Metrolist](https://github.com/MetrolistGroup/Metrolist), maintained under the public alias **KaeLDravén**.
+Unofficial Android community build of [Metrolist](https://github.com/MetrolistGroup/Metrolist), maintained under the public alias **Zeein**.
 
 This repository contains the reproducible customization patch and GitHub Actions workflow. The upstream Metrolist source is checked out for each build, patched without removing original contributor credits, compiled, verified, and published as a **new prerelease**. Existing releases are not overwritten.
 
