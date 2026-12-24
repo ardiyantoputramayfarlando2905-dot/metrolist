@@ -8,7 +8,7 @@
 - Community patch: scripts/patch_metrolist_about.py
 - Application license: GNU GPL version 3.0. See LICENSE.
 
-The custom About entry uses the public alias KaeLDravén and the project's public WhatsApp announcement channel. It does not publish a personal phone number, full legal name, or school/class details.
+The custom About entry uses the public alias Zeein and the project's public WhatsApp announcement channel. It does not publish a personal phone number, full legal name, or school/class details.
 
 To reproduce the APK locally, check out the upstream source, then run:
 
