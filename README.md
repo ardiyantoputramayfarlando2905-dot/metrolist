@@ -14,14 +14,14 @@ This repository contains the reproducible customization patch and GitHub Actions
 
 ## APK variants
 
-- `Metrolist-Community.apk`: standard flavor, debug build type.
-- `Metrolist-Community-foss.apk`: FOSS flavor, debug build type. It keeps the upstream FOSS configuration, including the disabled in-app updater and excluded Sentry integration.
+- `Metrolist-Community.apk`: standard flavor, debug build type, package ID `com.metrolist.music.debug`.
+- `Metrolist-Community-foss.apk`: FOSS flavor, release build type, package ID `com.metrolist.music`. It keeps the upstream FOSS configuration, including the disabled in-app updater and excluded Sentry integration.
 
-Both are test prereleases with the same application ID (`com.metrolist.music.debug`). They are alternatives; install one at a time rather than side by side.
+The upstream build disables the FOSS debug and benchmark variants; the supported FOSS output is `FossRelease`. The standard/debug and FOSS/release APKs have different package IDs and can be installed side by side.
 
 ## Install notes
 
-The APKs are debug-signed test builds and may be unstable. GitHub-hosted runners generate a temporary debug signing key, so a later nightly may not be accepted as an in-place update. Back up app data before uninstalling an older community build.
+These are community test prereleases, not production-signed updates. The standard debug APK uses the runner's temporary Android debug key; the FOSS release APK uses a temporary CI test keystore created for that run. A later nightly may therefore require uninstalling the earlier APK before installing the new one. Back up app data before uninstalling.
 
 ## Releases
 
