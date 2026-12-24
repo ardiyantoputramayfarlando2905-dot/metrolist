@@ -53,7 +53,7 @@ def main() -> None:
         '        listOf(\n            AboutContributor(\n                name = "Show",\n',
         '        listOf(\n'
         '            AboutContributor(\n'
-        '                name = "KaeLDravén",\n'
+        '                name = "Zeein",\n'
         '                role = AboutContributorRole.CUSTOM_BUILD_MAINTAINER,\n'
         '                websiteUrl = "https://github.com/ardiyantoputramayfarlando2905-dot/metrolist",\n'
         '                avatarShape = AboutAvatarShape.COOKIE_6_SIDED,\n'
